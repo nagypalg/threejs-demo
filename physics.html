@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Physics: knock down the wall</title>
+  <meta name="description" content="Throw balls at a wall of blocks and see how a physics engine decides what happens.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f0762b' d='M3 4l8 6h10l8-6-2 15-11 10L5 19z'/%3E%3C/svg%3E">
+  <script type="module" src="/src/physics.ts"></script>
+</head>
+<body data-page="physics">
+  <article>
+    <nav><a href="index.html">All scenes</a><a href="models.html">Next: models</a></nav>
+    <h1>Knock down the wall</h1>
+    <p>Three.js only draws. A second library called Rapier works out how things fall, bump and slide. Try throwing a ball at each step.</p>
+    <ol id="steps">
+      <li><button type="button" aria-pressed="false"><b>1. Just a drawing</b><span>Three.js draws 181 blocks, but nothing says they are solid. A ball flies straight through them.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>2. What the engine sees</b><span>Rapier gets a plain box for each block and a sphere for each ball. It knows their size and weight, not their colour.</span></button></li>
+      <li><button type="button" aria-pressed="true"><b>3. Put them together</b><span>On every frame Rapier applies gravity, finds what is touching and pushes it apart. Three.js then draws each block where Rapier says it is.</span></button></li>
+    </ol>
+    <div class="choices" id="gravity" role="group" aria-label="Gravity">
+      <button type="button" value="1.62">Moon gravity</button>
+      <button type="button" value="9.81">Earth</button>
+      <button type="button" value="24.79">Jupiter</button>
+    </div>
+    <div class="choices">
+      <button type="button" id="slow" aria-pressed="false">Slow motion</button>
+      <button type="button" id="rebuild">Rebuild the wall</button>
+    </div>
+  </article>
+  <div class="stage">
+    <canvas id="gl"></canvas>
+    <p id="status"></p>
+    <p id="hint">Click anywhere to throw a ball.</p>
+    <p id="note" role="status">Loading</p>
+  </div>
+</body>
+</html>

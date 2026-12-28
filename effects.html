@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Effects: before and after</title>
+  <meta name="description" content="Compare a 3D scene as drawn with the same scene after four post-processing effects.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f0762b' d='M3 4l8 6h10l8-6-2 15-11 10L5 19z'/%3E%3C/svg%3E">
+  <script type="module" src="/src/effects.ts"></script>
+</head>
+<body data-page="effects">
+  <article>
+    <nav><a href="index.html">All scenes</a><a href="shaders.html">Next: shaders</a></nav>
+    <h1>Before and after</h1>
+    <p>Three.js can draw the scene to a hidden picture and edit it before it reaches your screen. This is called post-processing. Both halves show the same moment. Drag the white handle to compare them, and drag the picture to turn the view.</p>
+    <p>Switch each edit on or off to see what it adds.</p>
+    <ol id="steps" class="switches">
+      <li><button type="button" value="bloom" aria-pressed="true"><b>Bloom</b><span>Very bright spots spill light over what is next to them.</span></button></li>
+      <li><button type="button" value="focus" aria-pressed="true"><b>Depth of field</b><span>Things nearer or farther than the fox go out of focus, as they do in a camera.</span></button></li>
+      <li><button type="button" value="grade" aria-pressed="true"><b>Colour grade</b><span>Dark areas shift towards violet and bright areas towards orange.</span></button></li>
+      <li><button type="button" value="film" aria-pressed="true"><b>Grain and vignette</b><span>Adds film speckle and darkens the corners to draw your eye to the middle.</span></button></li>
+    </ol>
+
+    <p class="credit">Fox model by PixelMannen (CC0), animated by tomkranis and converted by AsoboStudio and scurest (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+  </article>
+  <div class="stage">
+    <canvas id="gl"></canvas>
+    <button type="button" id="divider" aria-label="Move the divider with the left and right arrow keys"></button>
+    <p id="before">As drawn</p>
+    <p id="after">After the edits</p>
+    <p id="note" role="status">Loading</p>
+  </div>
+</body>
+</html>

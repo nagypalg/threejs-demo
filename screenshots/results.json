@@ -1,0 +1,42 @@
+[
+  {
+    "page": "index",
+    "fps": 60,
+    "worstFrameMs": 16.8,
+    "lateFrames": "0/361",
+    "canvas": "1875x948",
+    "gpu": "ANGLE (NVIDIA Corporation, Quadro RTX 3000/PCIe/SSE2, OpenGL 4.5.0)"
+  },
+  {
+    "page": "shaders",
+    "fps": 60,
+    "worstFrameMs": 16.8,
+    "lateFrames": "0/361",
+    "canvas": "1275x948",
+    "gpu": "ANGLE (NVIDIA Corporation, Quadro RTX 3000/PCIe/SSE2, OpenGL 4.5.0)"
+  },
+  {
+    "page": "physics",
+    "fps": 60,
+    "worstFrameMs": 16.8,
+    "lateFrames": "0/361",
+    "canvas": "1275x948",
+    "gpu": "ANGLE (NVIDIA Corporation, Quadro RTX 3000/PCIe/SSE2, OpenGL 4.5.0)"
+  },
+  {
+    "page": "models",
+    "fps": 60,
+    "worstFrameMs": 16.8,
+    "lateFrames": "0/361",
+    "canvas": "1275x948",
+    "gpu": "ANGLE (NVIDIA Corporation, Quadro RTX 3000/PCIe/SSE2, OpenGL 4.5.0)"
+  },
+  {
+    "page": "effects",
+    "fps": 60,
+    "worstFrameMs": 16.8,
+    "lateFrames": "0/361",
+    "canvas": "1275x948",
+    "gpu": "ANGLE (NVIDIA Corporation, Quadro RTX 3000/PCIe/SSE2, OpenGL 4.5.0)"
+  }
+]

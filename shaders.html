@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Shaders: a sea from a flat sheet</title>
+  <meta name="description" content="See how a shader bends and colours a flat sheet until it looks like the sea.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f0762b' d='M3 4l8 6h10l8-6-2 15-11 10L5 19z'/%3E%3C/svg%3E">
+  <script type="module" src="/src/shaders.ts"></script>
+</head>
+<body data-page="shaders">
+  <article>
+    <nav><a href="index.html">All scenes</a><a href="physics.html">Next: physics</a></nav>
+    <h1>A sea from a flat sheet</h1>
+    <p>A shader is a small program that runs on the graphics card. This one runs for every corner and every pixel of the sheet, on every frame. Click through the steps to watch it build up.</p>
+    <ol id="steps">
+      <li><button type="button" aria-pressed="false"><b>1. Start with a flat sheet</b><span>3D shapes are made of triangles. The top of this block has about 3,900 of them.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>2. Move every corner</b><span>The vertex shader adds five sine waves together and lifts each corner by the result. No corner knows about its neighbours.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>3. Colour by height</b><span>The fragment shader picks the colour of each pixel. Low water is dark, high water is light, and the crests turn white.</span></button></li>
+      <li><button type="button" aria-pressed="true"><b>4. Add sunlight</b><span>Slopes that face the sun get brighter. Water seen at a low angle reflects the sky. The boat uses the same wave formula to stay afloat.</span></button></li>
+    </ol>
+    <label for="height">Wave height<input id="height" type="range" min="0" max="1.8" step="0.01" value="1"></label>
+    <label for="speed">Speed<input id="speed" type="range" min="0" max="3" step="0.01" value="1"></label>
+  </article>
+  <div class="stage">
+    <canvas id="gl"></canvas>
+    <p id="hint">Click the water to drop a stone. Drag to turn the view.</p>
+    <p id="note" role="status">Loading</p>
+  </div>
+</body>
+</html>

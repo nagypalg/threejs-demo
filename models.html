@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Models: a fox from a file</title>
+  <meta name="description" content="Take a 3D model file apart: triangles, a picture, bones and movement.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f0762b' d='M3 4l8 6h10l8-6-2 15-11 10L5 19z'/%3E%3C/svg%3E">
+  <script type="module" src="/src/models.ts"></script>
+</head>
+<body data-page="models">
+  <article>
+    <nav><a href="index.html">All scenes</a><a href="effects.html">Next: effects</a></nav>
+    <h1>A fox from a file</h1>
+    <p>Artists make 3D models in programs such as Blender and save them as files. Three.js loads this fox from one 163 KB file called fox.glb. The steps show what is inside it.</p>
+    <ol id="steps">
+      <li><button type="button" aria-pressed="false"><b>1. Triangles</b><span>The shape is a shell of 576 flat triangles. There is nothing inside.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>2. A picture</b><span>One flat picture is wrapped around the shell to colour it, like paper around a gift. This is called a texture.</span></button></li>
+      <li><button type="button" aria-pressed="false"><b>3. Bones</b><span>A skeleton of 24 joints sits inside. Each corner of the shell follows the joints it is tied to.</span></button></li>
+      <li><button type="button" aria-pressed="true"><b>4. Movement</b><span>The file also stores how the joints turn over time. Three.js plays that back and blends from one movement to the next.</span></button></li>
+    </ol>
+    <div class="choices" id="clips" role="group" aria-label="Movement">
+      <button type="button">Look around</button>
+      <button type="button">Walk</button>
+      <button type="button">Run</button>
+    </div>
+    <label for="speed">Speed<input id="speed" type="range" min="0" max="2" step="0.01" value="1"></label>
+    <p class="credit">Fox model by PixelMannen (CC0), animated by tomkranis and converted by AsoboStudio and scurest (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+  </article>
+  <div class="stage">
+    <canvas id="gl"></canvas>
+    <p id="hint">Drag to walk around the fox. Scroll to move closer.</p>
+    <p id="note" role="status">Loading</p>
+  </div>
+</body>
+</html>

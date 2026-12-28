@@ -1,0 +1,13 @@
+@import '@fontsource-variable/big-shoulders/index.css';
+@import '@fontsource-variable/hanken-grotesk/index.css';
+
+* { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; }
+body { font: 17px/1.5 'Hanken Grotesk Variable', Arial, sans-serif; color: #150f1c; background: #fff; }
+h1, h2 { margin: 0; font-family: 'Big Shoulders Variable', 'Arial Narrow', sans-serif; font-weight: 800; line-height: 0.94; }
+p { margin: 0; }
+a { color: inherit; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+#gl { display: block; width: 100%; height: 100%; }
