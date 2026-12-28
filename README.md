@@ -1,5 +1,7 @@
 # Three.js demo
 
+**[Open the live site](https://nagypalg.github.io/threejs-demo/)**
+
 One gallery page and four interactive scenes. Each scene explains, in plain English, what it shows and how it works.
 
 | Page | Topic | Code |
@@ -17,6 +19,8 @@ One gallery page and four interactive scenes. Each scene explains, in plain Engl
 - `npm run build` checks the types and writes the finished site to `dist`.
 - `npm run preview` serves the finished site.
 - `npm run check` builds the site, tries every control, and measures the frame rate of each page. It opens a Chrome window for about 40 seconds. Leave the window visible while it runs. Set `CHROME` if Chrome is not at `/usr/bin/google-chrome`.
+
+Every push to `master` builds the site and publishes it to GitHub Pages (`.github/workflows/pages.yml`).
 
 ## Add a scene
 
