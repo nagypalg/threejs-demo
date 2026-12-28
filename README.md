@@ -31,3 +31,9 @@ Every push to `master` builds the site and publishes it to GitHub Pages (`.githu
 ## Credits
 
 The fox is from the [Khronos glTF sample assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox). The model is by PixelMannen (CC0). The rig and animation are by tomkranis, and the glTF conversion is by AsoboStudio and scurest (both CC BY 4.0).
+
+## License
+
+The code is under the [MIT License](LICENSE). The fox model (`public/fox.glb`) is not. It keeps the licenses listed under Credits.
+
+The build writes `third-party-notices.txt`, which holds the licenses of the libraries, fonts and fox model that ship with the site. The gallery links to it. The list of packages comes from `dependencies` in `package.json`.
